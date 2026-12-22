@@ -440,6 +440,7 @@ message SchedulesRequest {
         string stop_point_id = 6;
     }
     optional TimetablesRequest.GroupBy group_by = 5 [default=ROUTE];
+    optional int32 items_per_schedule = 7;
 }
 
 message TimetablesRequest {
